@@ -1,0 +1,30 @@
+{
+  "allocated_cidr": "10.10.4.0/24",
+  "broadcast_address": "10.10.4.255",
+  "dhcp_enabled": false,
+  "dhcp_range_end": "10.10.4.253",
+  "dhcp_range_start": "10.10.4.5",
+  "dns_reverse_zone": true,
+  "environment": "prod",
+  "gateway_ip": "10.10.4.1",
+  "netmask": "255.255.255.0",
+  "network_address": "10.10.4.0",
+  "owner_team": "data-infra",
+  "pool_id": "pool-aws-prod-use1",
+  "posture_tags": [
+    "prod_protected",
+    "static_ip_only",
+    "ptr_zone_enabled"
+  ],
+  "prefix_len": 24,
+  "provider": "aws-ipam",
+  "region": "us-east-1",
+  "reservation_id": "res-aws-rds-002",
+  "reverse_dns_zone_name": "4.10.10.in-addr.arpa",
+  "tier": "data-tier",
+  "total_addresses": 256,
+  "usable_host_ips": 251,
+  "vlan_id": 120,
+  "vrf_domain": "vrf-prod-global",
+  "workload_name": "rds-aurora-cluster"
+}

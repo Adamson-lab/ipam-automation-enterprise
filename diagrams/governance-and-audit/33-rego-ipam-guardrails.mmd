@@ -1,0 +1,4 @@
+flowchart LR
+    Pool["Pool Input"] --> Rego["policies/ipam_guardrails.rego"]
+    Res["Reservation Input"] --> Rego
+    Rego --> Allow["allow_pool & allow_reservation"]

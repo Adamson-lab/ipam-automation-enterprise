@@ -1,0 +1,4 @@
+flowchart LR
+    Alloc["allocated_ips_in_pool"] --> Ratio["round((allocated / total) * 100, 2)"]
+    Total["supernet.num_addresses"] --> Ratio
+    Ratio --> Report["pool-utilization-report.json"]

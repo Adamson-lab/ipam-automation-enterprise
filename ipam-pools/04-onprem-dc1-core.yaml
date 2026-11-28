@@ -1,0 +1,10 @@
+pool_id: pool-dc1-prod-lagos
+provider: onprem-infoblox
+region: dc1-lagos
+environment: prod
+supernet_cidr: 172.24.0.0/16
+default_netmask_len: 24
+vrf_domain: vrf-prod-global
+allow_public_routable: false
+auto_reclaim_orphans: false
+owner_team: dc-netops

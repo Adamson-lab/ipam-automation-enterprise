@@ -1,0 +1,27 @@
+flowchart TD
+    subgraph Inputs["Declarative YAML Inputs"]
+        Pools["ipam-pools/*.yaml (5 Supernets)"]
+        Res["ipam-reservations/*.yaml (8 Workloads)"]
+    end
+
+    subgraph Engine["ipamctl Python Allocation & Audit Core"]
+        CLI["src/ipamctl/cli.py"]
+        Plan["src/ipamctl/planner.py"]
+        Chain["ledger/ipam_chain.py"]
+        CLI --> Plan --> Chain
+    end
+
+    subgraph Artifacts["Compiled Multi-Cloud & DDI Outputs"]
+        J1["generated/aws-ipam/*.json"]
+        J2["generated/azure-ipam/*.json"]
+        J3["generated/gcp-ipam/*.json"]
+        J4["generated/onprem-infoblox/*.json"]
+        CSV["generated/unified-reports/ipam-allocation-matrix.csv"]
+        DHCP["generated/unified-reports/dhcp-scopes.json"]
+        BIND["generated/unified-reports/reverse-dns-zones.txt"]
+        UTIL["generated/unified-reports/pool-utilization-report.json"]
+    end
+
+    Pools --> CLI
+    Res --> CLI
+    Chain --> J1 & J2 & J3 & J4 & CSV & DHCP & BIND & UTIL

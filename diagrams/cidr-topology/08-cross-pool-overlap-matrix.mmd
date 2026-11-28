@@ -1,0 +1,6 @@
+flowchart LR
+    PoolA["Pool A CIDR"] --> Pair["Same VRF Domain?"]
+    PoolB["Pool B CIDR"] --> Pair
+    Pair -->|Yes| Over{"net_a.overlaps(net_b)?"}
+    Over -->|Yes| Err["Emit VRF CIDR Collision Error"]
+    Over -->|No| Ok["Disjoint Supernets"]

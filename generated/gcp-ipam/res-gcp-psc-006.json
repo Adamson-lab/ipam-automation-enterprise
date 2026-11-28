@@ -1,0 +1,30 @@
+{
+  "allocated_cidr": "10.30.0.0/24",
+  "broadcast_address": "10.30.0.255",
+  "dhcp_enabled": false,
+  "dhcp_range_end": "10.30.0.253",
+  "dhcp_range_start": "10.30.0.4",
+  "dns_reverse_zone": true,
+  "environment": "shared-services",
+  "gateway_ip": "10.30.0.1",
+  "netmask": "255.255.255.0",
+  "network_address": "10.30.0.0",
+  "owner_team": "platform-net",
+  "pool_id": "pool-gcp-shared-usc1",
+  "posture_tags": [
+    "nonprod_scoped",
+    "static_ip_only",
+    "ptr_zone_enabled"
+  ],
+  "prefix_len": 24,
+  "provider": "gcp-ipam",
+  "region": "us-central1",
+  "reservation_id": "res-gcp-psc-006",
+  "reverse_dns_zone_name": "0.30.10.in-addr.arpa",
+  "tier": "core-transit",
+  "total_addresses": 256,
+  "usable_host_ips": 252,
+  "vlan_id": 301,
+  "vrf_domain": "vrf-shared-transit",
+  "workload_name": "psc-service-connect"
+}

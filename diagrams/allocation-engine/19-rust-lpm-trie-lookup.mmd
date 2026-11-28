@@ -1,0 +1,3 @@
+flowchart LR
+    IP["Probe IPv4 10.10.2.45"] --> Rust["src/rust_cidr_trie/trie.rs"]
+    Rust --> LPM["Longest-Prefix Match (/22 res-aws-eks-001)"]

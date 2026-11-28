@@ -1,0 +1,3 @@
+flowchart LR
+    Mod["infra/modules/ipam-audit-warehouse"] --> Ret["retention_days >= 90 (default 365)"]
+    Ret --> Worm["worm_locked = true"]

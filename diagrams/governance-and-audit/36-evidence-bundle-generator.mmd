@@ -1,0 +1,5 @@
+flowchart LR
+    Ev["scripts/collect_evidence.py"] --> Val["run_validate"]
+    Val --> Comp["compile_ipam_artifacts"]
+    Comp --> Test["unittest suite"]
+    Test --> File["evidence/latest-ipam-automation-run.json"]

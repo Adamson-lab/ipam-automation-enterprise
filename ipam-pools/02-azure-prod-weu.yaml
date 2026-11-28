@@ -1,0 +1,10 @@
+pool_id: pool-az-prod-weu
+provider: azure-ipam
+region: westeurope
+environment: prod
+supernet_cidr: 10.20.0.0/16
+default_netmask_len: 24
+vrf_domain: vrf-prod-global
+allow_public_routable: false
+auto_reclaim_orphans: true
+owner_team: cloud-net-core

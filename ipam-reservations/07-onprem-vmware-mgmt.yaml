@@ -1,0 +1,9 @@
+reservation_id: res-dc1-esxi-007
+pool_id: pool-dc1-prod-lagos
+workload_name: vsphere-mgmt-cluster
+tier: management
+requested_prefix_len: 24
+vlan_id: 410
+dhcp_enabled: true
+dns_reverse_zone: true
+owner_team: dc-netops

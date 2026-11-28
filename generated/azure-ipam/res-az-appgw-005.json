@@ -1,0 +1,30 @@
+{
+  "allocated_cidr": "10.20.4.0/25",
+  "broadcast_address": "10.20.4.127",
+  "dhcp_enabled": true,
+  "dhcp_range_end": "10.20.4.125",
+  "dhcp_range_start": "10.20.4.5",
+  "dns_reverse_zone": true,
+  "environment": "prod",
+  "gateway_ip": "10.20.4.1",
+  "netmask": "255.255.255.128",
+  "network_address": "10.20.4.0",
+  "owner_team": "edge-security",
+  "pool_id": "pool-az-prod-weu",
+  "posture_tags": [
+    "prod_protected",
+    "dhcp_managed",
+    "ptr_zone_enabled"
+  ],
+  "prefix_len": 25,
+  "provider": "azure-ipam",
+  "region": "westeurope",
+  "reservation_id": "res-az-appgw-005",
+  "reverse_dns_zone_name": "4.20.10.in-addr.arpa",
+  "tier": "edge-ingress",
+  "total_addresses": 128,
+  "usable_host_ips": 123,
+  "vlan_id": 205,
+  "vrf_domain": "vrf-prod-global",
+  "workload_name": "appgw-waf-edge"
+}

@@ -1,0 +1,4 @@
+provider_id: aws-ipam
+control_plane: AWS_VPC_IPAM
+reserved_ips_per_subnet: 5
+supports_byoip: true

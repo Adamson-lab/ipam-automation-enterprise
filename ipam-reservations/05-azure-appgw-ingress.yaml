@@ -1,0 +1,9 @@
+reservation_id: res-az-appgw-005
+pool_id: pool-az-prod-weu
+workload_name: appgw-waf-edge
+tier: edge-ingress
+requested_prefix_len: 25
+vlan_id: 205
+dhcp_enabled: true
+dns_reverse_zone: true
+owner_team: edge-security

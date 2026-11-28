@@ -1,0 +1,5 @@
+flowchart TB
+    Block["Total Block Size (2^(32-prefix))"] --> AWS["aws-ipam: -5 reserved IPs"]
+    Block --> AZ["azure-ipam: -5 reserved IPs"]
+    Block --> GCP["gcp-ipam: -4 reserved IPs"]
+    Block --> DC["onprem-infoblox: -3 reserved IPs"]

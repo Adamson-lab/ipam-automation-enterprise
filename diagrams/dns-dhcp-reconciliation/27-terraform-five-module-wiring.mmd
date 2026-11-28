@@ -1,0 +1,6 @@
+flowchart TB
+    M1["aws-vpc-ipam"] --> Stack["enterprise-multicloud-ipam"]
+    M2["azure-virtual-network-manager"] --> Stack
+    M3["gcp-vpc-ip-allocation"] --> Stack
+    M4["onprem-dhcp-dns-sync"] --> Stack
+    M5["ipam-audit-warehouse"] --> Stack

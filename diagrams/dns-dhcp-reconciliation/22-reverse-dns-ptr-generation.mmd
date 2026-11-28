@@ -1,0 +1,3 @@
+flowchart LR
+    Flag{"dns_reverse_zone == true?"} -->|Yes| Zone["Compute in-addr.arpa Zone + Gateway PTR Record"]
+    Zone --> Txt["generated/unified-reports/reverse-dns-zones.txt"]

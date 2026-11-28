@@ -1,0 +1,5 @@
+flowchart LR
+    Cursor["Current Cursor Integer"] --> Mod{"cursor % block_size == 0?"}
+    Mod -->|Yes| Aligned["Aligned Network Address"]
+    Mod -->|No| Pad["cursor += block_size - (cursor % block_size)"]
+    Pad --> Aligned

@@ -1,0 +1,3 @@
+flowchart LR
+    Dict["AllocatedSubnet.to_dict()"] --> Sort["json.dumps(sort_keys=True)"]
+    Sort --> Out["generated/<provider>/<reservation_id>.json"]

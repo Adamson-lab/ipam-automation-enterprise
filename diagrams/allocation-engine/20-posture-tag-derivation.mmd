@@ -1,0 +1,5 @@
+flowchart TB
+    Sub["AllocatedSubnet"] --> T1["prod_protected / nonprod_scoped"]
+    Sub --> T2["dhcp_managed / static_ip_only"]
+    Sub --> T3["ptr_zone_enabled"]
+    Sub --> T4["high_density_block (usable_ips >= 500)"]

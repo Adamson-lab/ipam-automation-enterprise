@@ -1,0 +1,5 @@
+flowchart LR
+    Push["Push / PR"] --> Doc["doctor.py"]
+    Doc --> Val["ipamctl validate"]
+    Val --> Comp["ipamctl compile"]
+    Comp --> Unit["unittest discover"]

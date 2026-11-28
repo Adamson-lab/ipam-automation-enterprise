@@ -1,0 +1,10 @@
+pool_id: pool-aws-stg-usw2
+provider: aws-ipam
+region: us-west-2
+environment: staging
+supernet_cidr: 10.40.0.0/16
+default_netmask_len: 24
+vrf_domain: vrf-nonprod
+allow_public_routable: false
+auto_reclaim_orphans: true
+owner_team: app-platform

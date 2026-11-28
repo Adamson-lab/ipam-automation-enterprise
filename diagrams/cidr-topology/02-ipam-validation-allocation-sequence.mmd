@@ -1,0 +1,18 @@
+sequenceDiagram
+    autonumber
+    participant NetEng as Network Architect
+    participant Val as ipamctl Validator
+    participant VLSM as VLSM Allocator
+    participant DNS_DHCP as DNS & DHCP Exporter
+    participant Ledger as IpamAuditLedger
+
+    NetEng->>Val: submit ipam-pools/*.yaml + ipam-reservations/*.yaml
+    Val->>Val: verify RFC1918 supernets, VLAN bounds (1..4094), and VRF non-overlap
+    alt Overlap or Schema Violation Detected
+        Val-->>NetEng: exit 1 with exact VRF CIDR collision report
+    else All Pools & Reservations Valid
+        Val->>VLSM: carve aligned subnets largest-prefix-first
+        VLSM->>DNS_DHCP: emit provider JSONs, CSV matrix, DHCP scopes, BIND PTR zones
+        VLSM->>Ledger: chain SHA-256 entry for every pool & subnet
+        Ledger-->>NetEng: exit 0 with head_hash and utilization metrics
+    end

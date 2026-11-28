@@ -1,0 +1,4 @@
+provider_id: onprem-infoblox
+control_plane: INFOBLOX_NIOS_WAPI
+reserved_ips_per_subnet: 3
+supports_byoip: false

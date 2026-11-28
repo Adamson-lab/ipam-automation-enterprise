@@ -1,0 +1,10 @@
+pool_id: pool-gcp-shared-usc1
+provider: gcp-ipam
+region: us-central1
+environment: shared-services
+supernet_cidr: 10.30.0.0/16
+default_netmask_len: 24
+vrf_domain: vrf-shared-transit
+allow_public_routable: false
+auto_reclaim_orphans: true
+owner_team: platform-net

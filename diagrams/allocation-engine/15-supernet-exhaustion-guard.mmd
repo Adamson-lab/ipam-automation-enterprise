@@ -1,0 +1,4 @@
+flowchart LR
+    Next["cursor + block_size - 1"] --> Bound{"<= supernet.broadcast_address?"}
+    Bound -->|Yes| Commit["Commit AllocatedSubnet"]
+    Bound -->|No| Exhaust["Raise Supernet Exhausted ValueError"]

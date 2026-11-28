@@ -1,0 +1,10 @@
+pool_id: pool-aws-prod-use1
+provider: aws-ipam
+region: us-east-1
+environment: prod
+supernet_cidr: 10.10.0.0/16
+default_netmask_len: 24
+vrf_domain: vrf-prod-global
+allow_public_routable: false
+auto_reclaim_orphans: true
+owner_team: cloud-net-core

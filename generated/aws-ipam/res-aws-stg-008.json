@@ -1,0 +1,31 @@
+{
+  "allocated_cidr": "10.40.0.0/23",
+  "broadcast_address": "10.40.1.255",
+  "dhcp_enabled": true,
+  "dhcp_range_end": "10.40.1.253",
+  "dhcp_range_start": "10.40.0.5",
+  "dns_reverse_zone": true,
+  "environment": "staging",
+  "gateway_ip": "10.40.0.1",
+  "netmask": "255.255.254.0",
+  "network_address": "10.40.0.0",
+  "owner_team": "app-platform",
+  "pool_id": "pool-aws-stg-usw2",
+  "posture_tags": [
+    "nonprod_scoped",
+    "dhcp_managed",
+    "ptr_zone_enabled",
+    "high_density_block"
+  ],
+  "prefix_len": 23,
+  "provider": "aws-ipam",
+  "region": "us-west-2",
+  "reservation_id": "res-aws-stg-008",
+  "reverse_dns_zone_name": "40.10.in-addr.arpa",
+  "tier": "workload-compute",
+  "total_addresses": 512,
+  "usable_host_ips": 507,
+  "vlan_id": 510,
+  "vrf_domain": "vrf-nonprod",
+  "workload_name": "staging-app-mesh"
+}

@@ -1,0 +1,5 @@
+flowchart LR
+    Net["Network .0"] --> GW["Gateway .1"]
+    GW --> Res["Provider Reserved (.2..N)"]
+    Res --> Start["DHCP Pool Start"]
+    Start --> End["DHCP Pool End (.broadcast - 2)"]

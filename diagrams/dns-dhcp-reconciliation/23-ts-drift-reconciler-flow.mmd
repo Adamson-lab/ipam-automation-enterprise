@@ -1,0 +1,4 @@
+flowchart LR
+    Desired["Desired Subnet Allocations"] --> TS["src/ts_reconciler/reconciler.ts"]
+    Live["Observed Cloud VPC/VNet CIDRs"] --> TS
+    TS --> Status["IN_SYNC / CIDR_DRIFT / MISSING_IN_CLOUD"]

@@ -1,0 +1,4 @@
+flowchart TB
+    Super["10.10.0.0/16 (65,536 IPs)"] --> S1["10.10.0.0/22 EKS Workers (1024 IPs)"]
+    Super --> S2["10.10.4.0/24 RDS Aurora (256 IPs)"]
+    Super --> S3["10.10.5.0/27 TGW ENIs (32 IPs)"]

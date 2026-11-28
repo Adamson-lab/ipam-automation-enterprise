@@ -1,0 +1,31 @@
+{
+  "allocated_cidr": "10.10.0.0/22",
+  "broadcast_address": "10.10.3.255",
+  "dhcp_enabled": true,
+  "dhcp_range_end": "10.10.3.253",
+  "dhcp_range_start": "10.10.0.5",
+  "dns_reverse_zone": true,
+  "environment": "prod",
+  "gateway_ip": "10.10.0.1",
+  "netmask": "255.255.252.0",
+  "network_address": "10.10.0.0",
+  "owner_team": "container-platform",
+  "pool_id": "pool-aws-prod-use1",
+  "posture_tags": [
+    "prod_protected",
+    "dhcp_managed",
+    "ptr_zone_enabled",
+    "high_density_block"
+  ],
+  "prefix_len": 22,
+  "provider": "aws-ipam",
+  "region": "us-east-1",
+  "reservation_id": "res-aws-eks-001",
+  "reverse_dns_zone_name": "10.10.in-addr.arpa",
+  "tier": "workload-compute",
+  "total_addresses": 1024,
+  "usable_host_ips": 1019,
+  "vlan_id": 110,
+  "vrf_domain": "vrf-prod-global",
+  "workload_name": "eks-prod-workers"
+}

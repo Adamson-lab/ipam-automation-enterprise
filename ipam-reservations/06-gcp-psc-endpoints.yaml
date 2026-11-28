@@ -1,0 +1,9 @@
+reservation_id: res-gcp-psc-006
+pool_id: pool-gcp-shared-usc1
+workload_name: psc-service-connect
+tier: core-transit
+requested_prefix_len: 24
+vlan_id: 301
+dhcp_enabled: false
+dns_reverse_zone: true
+owner_team: platform-net

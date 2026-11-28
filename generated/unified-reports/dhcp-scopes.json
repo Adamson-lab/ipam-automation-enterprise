@@ -1,0 +1,57 @@
+[
+  {
+    "domain_name": "corp.internal",
+    "netmask": "255.255.252.0",
+    "pool_end": "10.10.3.253",
+    "pool_start": "10.10.0.5",
+    "provider": "aws-ipam",
+    "reservation_id": "res-aws-eks-001",
+    "router_option_3": "10.10.0.1",
+    "subnet": "10.10.0.0",
+    "vlan_id": 110
+  },
+  {
+    "domain_name": "corp.internal",
+    "netmask": "255.255.254.0",
+    "pool_end": "10.40.1.253",
+    "pool_start": "10.40.0.5",
+    "provider": "aws-ipam",
+    "reservation_id": "res-aws-stg-008",
+    "router_option_3": "10.40.0.1",
+    "subnet": "10.40.0.0",
+    "vlan_id": 510
+  },
+  {
+    "domain_name": "corp.internal",
+    "netmask": "255.255.252.0",
+    "pool_end": "10.20.3.253",
+    "pool_start": "10.20.0.5",
+    "provider": "azure-ipam",
+    "reservation_id": "res-az-aks-004",
+    "router_option_3": "10.20.0.1",
+    "subnet": "10.20.0.0",
+    "vlan_id": 210
+  },
+  {
+    "domain_name": "corp.internal",
+    "netmask": "255.255.255.128",
+    "pool_end": "10.20.4.125",
+    "pool_start": "10.20.4.5",
+    "provider": "azure-ipam",
+    "reservation_id": "res-az-appgw-005",
+    "router_option_3": "10.20.4.1",
+    "subnet": "10.20.4.0",
+    "vlan_id": 205
+  },
+  {
+    "domain_name": "corp.internal",
+    "netmask": "255.255.255.0",
+    "pool_end": "172.24.0.253",
+    "pool_start": "172.24.0.4",
+    "provider": "onprem-infoblox",
+    "reservation_id": "res-dc1-esxi-007",
+    "router_option_3": "172.24.0.1",
+    "subnet": "172.24.0.0",
+    "vlan_id": 410
+  }
+]

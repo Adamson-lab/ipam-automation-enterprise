@@ -1,0 +1,35 @@
+erDiagram
+    IPAM_POOL ||--o{ IPAM_RESERVATION : "carves_subnets_from"
+    IPAM_POOL {
+        string pool_id PK
+        string provider
+        string region
+        string environment
+        string supernet_cidr
+        string vrf_domain
+    }
+    IPAM_RESERVATION {
+        string reservation_id PK
+        string pool_id FK
+        string workload_name
+        string tier
+        int requested_prefix_len
+        int vlan_id
+        bool dhcp_enabled
+        bool dns_reverse_zone
+    }
+    ALLOCATED_SUBNET ||--|| IPAM_RESERVATION : "materializes"
+    ALLOCATED_SUBNET {
+        string allocated_cidr PK
+        string gateway_ip
+        string dhcp_range_start
+        string dhcp_range_end
+        int usable_host_ips
+        string reverse_dns_zone_name
+    }
+    IPAM_LEDGER_ENTRY }o--|| ALLOCATED_SUBNET : "attests_sha256"
+    IPAM_LEDGER_ENTRY {
+        int seq PK
+        string prev_hash
+        string entry_hash
+    }

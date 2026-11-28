@@ -1,0 +1,4 @@
+flowchart LR
+    IDs["pool_id & reservation_id"] --> SetCheck{"Already Seen?"}
+    SetCheck -->|Yes| Err["Reject Duplicate Identifier"]
+    SetCheck -->|No| Accept["Register Entity"]

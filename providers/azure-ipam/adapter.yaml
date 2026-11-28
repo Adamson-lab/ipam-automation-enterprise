@@ -1,0 +1,4 @@
+provider_id: azure-ipam
+control_plane: AZURE_VIRTUAL_NETWORK_MANAGER_IPAM
+reserved_ips_per_subnet: 5
+supports_byoip: true

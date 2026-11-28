@@ -1,0 +1,3 @@
+flowchart LR
+    Tamper["Modify payload_json or entry_hash"] --> Verify["IpamAuditLedger.verify()"]
+    Verify --> Alert["Returns (False, mismatch reason)"]

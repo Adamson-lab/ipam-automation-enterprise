@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+target/
+node_modules/
+.venv/
+.env
+.env.local
+.terraform/
+*.tfstate
+*.tfstate.*
+!generated/**/*.json
+!generated/**/*.csv
+!generated/**/*.txt

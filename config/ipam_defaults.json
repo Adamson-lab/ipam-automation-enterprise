@@ -1,0 +1,10 @@
+{
+  "allowed_providers": ["aws-ipam", "azure-ipam", "gcp-ipam", "onprem-infoblox"],
+  "allowed_environments": ["prod", "staging", "dev", "shared-services", "dmz"],
+  "allowed_tiers": ["core-transit", "workload-compute", "data-tier", "edge-ingress", "management"],
+  "rfc1918_supernets": ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"],
+  "min_prefix_len": 16,
+  "max_prefix_len": 28,
+  "reserved_gateway_offset": 1,
+  "dns_zone_suffix": "corp.internal"
+}

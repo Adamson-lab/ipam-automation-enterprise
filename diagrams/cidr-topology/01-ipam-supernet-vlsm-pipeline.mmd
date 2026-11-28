@@ -1,0 +1,26 @@
+flowchart LR
+    subgraph SupernetCatalog["1. Regional Supernet Catalog (ipam-pools/*.yaml)"]
+        P_AWS["pool-aws-prod-use1\n10.10.0.0/16 (vrf-prod-global)"]
+        P_AZ["pool-az-prod-weu\n10.20.0.0/16 (vrf-prod-global)"]
+        P_GCP["pool-gcp-shared-usc1\n10.30.0.0/16 (vrf-shared-transit)"]
+        P_DC["pool-dc1-prod-lagos\n172.24.0.0/16 (vrf-prod-global)"]
+    end
+
+    subgraph OverlapGate["2. VRF Overlap & RFC1918 Gate"]
+        RFC["RFC1918 Boundary Check\n(10/8, 172.16/12, 192.168/16)"]
+        VRF["Cross-Pool VRF Overlap Detector"]
+        RFC --> VRF
+    end
+
+    subgraph VLSMCarver["3. Largest-First VLSM Subnet Carver"]
+        Sort["Sort Reservations by Prefix Length\n(/22 -> /23 -> /24 -> /25 -> /27)"]
+        Align["Natural Power-of-2 Boundary Alignment"]
+        Reserve["Provider Reserved Host Deduction\n(AWS/Azure=5, GCP=4, Infoblox=3)"]
+        Sort --> Align --> Reserve
+    end
+
+    P_AWS --> RFC
+    P_AZ --> RFC
+    P_GCP --> RFC
+    P_DC --> RFC
+    VRF --> Sort

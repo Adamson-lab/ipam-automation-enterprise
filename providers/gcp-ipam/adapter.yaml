@@ -1,0 +1,4 @@
+provider_id: gcp-ipam
+control_plane: GCP_INTERNAL_IP_RANGE_ALLOCATOR
+reserved_ips_per_subnet: 4
+supports_byoip: true

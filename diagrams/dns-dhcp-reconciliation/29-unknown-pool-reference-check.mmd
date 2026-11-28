@@ -1,0 +1,4 @@
+flowchart LR
+    Res["reservation.pool_id"] --> Lookup{"Exists in ipam-pools?"}
+    Lookup -->|Yes| Link["Bind to Parent Supernet"]
+    Lookup -->|No| Fail["Reject Orphan Reservation"]

@@ -1,0 +1,3 @@
+flowchart LR
+    Flag{"dhcp_enabled == true?"} -->|Yes| Scope["Emit DHCP Scope (Option 3 Router, Pool Start/End, VLAN)"]
+    Flag -->|No| Static["Exclude from DHCP Scope Export"]

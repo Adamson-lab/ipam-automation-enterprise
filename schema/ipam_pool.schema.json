@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enterprise Multi-Cloud IPAM Regional Supernet Pool",
+  "type": "object",
+  "required": [
+    "pool_id",
+    "provider",
+    "region",
+    "environment",
+    "supernet_cidr",
+    "default_netmask_len",
+    "vrf_domain",
+    "allow_public_routable",
+    "auto_reclaim_orphans",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "pool_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": { "enum": ["aws-ipam", "azure-ipam", "gcp-ipam", "onprem-infoblox"] },
+    "region": { "type": "string", "minLength": 2, "maxLength": 48 },
+    "environment": { "enum": ["prod", "staging", "dev", "shared-services", "dmz"] },
+    "supernet_cidr": { "type": "string" },
+    "default_netmask_len": { "type": "integer", "minimum": 16, "maximum": 28 },
+    "vrf_domain": { "type": "string", "minLength": 2, "maxLength": 48 },
+    "allow_public_routable": { "type": "boolean" },
+    "auto_reclaim_orphans": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

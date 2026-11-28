@@ -1,0 +1,16 @@
+$TTL 3600
+; Auto-generated RFC 2317 PTR records from ipamctl
+; Zone: 10.10.in-addr.arpa (10.10.0.0/22)
+1.10.10.in-addr.arpa. IN PTR gw-eks-prod-workers.corp.internal.
+; Zone: 4.10.10.in-addr.arpa (10.10.4.0/24)
+1.4.10.10.in-addr.arpa. IN PTR gw-rds-aurora-cluster.corp.internal.
+; Zone: 40.10.in-addr.arpa (10.40.0.0/23)
+1.40.10.in-addr.arpa. IN PTR gw-staging-app-mesh.corp.internal.
+; Zone: 20.10.in-addr.arpa (10.20.0.0/22)
+1.20.10.in-addr.arpa. IN PTR gw-aks-eu-nodepool.corp.internal.
+; Zone: 4.20.10.in-addr.arpa (10.20.4.0/25)
+1.4.20.10.in-addr.arpa. IN PTR gw-appgw-waf-edge.corp.internal.
+; Zone: 0.24.172.in-addr.arpa (172.24.0.0/24)
+1.0.24.172.in-addr.arpa. IN PTR gw-vsphere-mgmt-cluster.corp.internal.
+; Zone: 0.30.10.in-addr.arpa (10.30.0.0/24)
+1.0.30.10.in-addr.arpa. IN PTR gw-psc-service-connect.corp.internal.

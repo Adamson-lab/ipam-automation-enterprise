@@ -1,0 +1,4 @@
+flowchart LR
+    VLAN["vlan_id"] --> Range{"1 <= vlan_id <= 4094?"}
+    Range -->|Yes| Valid["Valid IEEE 802.1Q VLAN"]
+    Range -->|No| Reject["Reject Invalid VLAN"]

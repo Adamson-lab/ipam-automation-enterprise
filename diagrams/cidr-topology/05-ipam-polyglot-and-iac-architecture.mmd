@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph PolyglotModules["Multi-Language IPAM Subsystems"]
+        Py["Python: ipamctl CLI, VLSM Planner, Ledger, Unit Tests"]
+        Go["Go: src/go_allocator/allocator.go (Binary Bitwise VLSM)"]
+        Rs["Rust: src/rust_cidr_trie/trie.rs (Longest-Prefix Match & Disjoint Check)"]
+        Ts["TypeScript: src/ts_reconciler/reconciler.ts (Desired vs Observed Drift)"]
+        Ps["PowerShell: scripts/verify_ipam_windows.ps1"]
+        Sh["Bash: scripts/run_polyglot_ipam.sh"]
+    end
+
+    subgraph TerraformModules["Enterprise Terraform IPAM Topology"]
+        M_AWS["infra/modules/aws-vpc-ipam"]
+        M_AZ["infra/modules/azure-virtual-network-manager"]
+        M_GCP["infra/modules/gcp-vpc-ip-allocation"]
+        M_DC["infra/modules/onprem-dhcp-dns-sync"]
+        M_LOG["infra/modules/ipam-audit-warehouse"]
+        Stack["infra/stacks/enterprise-multicloud-ipam"]
+        M_AWS & M_AZ & M_GCP & M_DC & M_LOG --> Stack
+    end
+
+    Sh --> Py
+    Sh -.-> Go & Rs & Ts

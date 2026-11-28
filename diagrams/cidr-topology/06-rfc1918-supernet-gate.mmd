@@ -1,0 +1,6 @@
+flowchart LR
+    CIDR["supernet_cidr"] --> Check{"In 10/8, 172.16/12, or 192.168/16?"}
+    Check -->|Yes| Pass["Private RFC1918 Verified"]
+    Check -->|No| PubFlag{"allow_public_routable?"}
+    PubFlag -->|true| Pass
+    PubFlag -->|false| Fail["Reject Non-RFC1918 Space"]
